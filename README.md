@@ -1,6 +1,5 @@
 # Momentum-Analysis-and-Prediction-in-Tennis-Matches
 ——大数据期末作业
-根据您提供的项目文件目录结构，我为您草拟了一份标准的 `README.md` 文档。该文档结合了您之前的研究报告内容与当前的代码结构，旨在清晰地展示项目的功能、运行方式及技术细节。
 
 ---
 
@@ -13,19 +12,22 @@
 ## 2. 目录结构 (Directory Structure)
 
 ```text
-├── data/               # 存放原始温网逐分数据集 (CSV)
-├── pictures/           # 存放生成的动量曲线、相空间图及特征重要性等图表
-├── results/            # 存放模型训练结果、预测得分及评估指标
-├── lstm.py             # 专门用于 LSTM 模型的定义与训练脚本
-├── main.py             # 项目主程序，负责全流程调度与多模型并行预测
-├── models.py           # 定义 Transformer, GRU+Attention 等多种深度学习架构
-[cite_start]├── preproc.py          # 数据预处理脚本，包含缺失值处理与 16 维特征工程 [cite: 82, 91]
-[cite_start]├── visualization.py    # 可视化工具，用于生成动量轨迹与相空间分析图 [cite: 104, 108]
-├── report.pdf          # 项目研究报告 
+├── data/               # 原始温网逐分数据集
+├── pictures/           # 动量曲线、相空间图等可视化图表
+├── results/            # 模型训练结果、预测得分及评估指标
+├── src/                # 核心源代码文件夹
+│   ├── lstm.py         # LSTM 模型定义与特定训练逻辑
+│   ├── main.py         # 项目主程序，负责全流程调度
+│   ├── models.py       # 多模型架构实现（Transformer, GRU, RNN等）
+│   ├── preproc.py      # 数据清洗与 16 维特征工程
+│   ├── test.py         # 模型单元测试脚本
+│   └── visualization.py # 动量轨迹与特征贡献度可视化
+├── report.pdf           # 项目报告
 └── README.md           # 项目说明文档
-
 ```
 
+### 项目网站：https://tennis-momentum-tb2ksj0.gamma.site/
+### github仓库链接：https://github.com/99wlj/Momentum-Analysis-and-Prediction-in-Tennis-Matches.git
 
 ## 3. 核心功能 (Core Features)
 
